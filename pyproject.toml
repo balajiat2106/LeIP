@@ -1,9 +1,7 @@
 [project]
 name = "leip"
 version = "0.1.0"
-description = "Add your description here"
+description = "Starting point for a legal document research assistant"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = [
-    "strands-agents>=1.10.0",
-]
+dependencies = []
